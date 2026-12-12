@@ -13,4 +13,5 @@ Running the port requires files from your own Xbox 360 disc. The development bui
 ## Research notes
 
 - [Europe Rev 1, Japan and USA/Canada compared](docs/EUROPE_REV1_VS_JAPAN_VS_USA_CANADA_DIFFERENCES.md) — All 477 non-executable files match. Only the executable header differs among the files on the three discs. Cross-region saves and updates remain untested.
+- [Regional evidence and datasets](docs/EVIDENCE.md) · [Audio and localisation](docs/LOCALISATION.md)
 - [Downloadable content](docs/DLC.md) — An inventory of four game add-ons and one dashboard theme, including files shared between packs. The packages were inspected offline. Loading them in the port remains untested.

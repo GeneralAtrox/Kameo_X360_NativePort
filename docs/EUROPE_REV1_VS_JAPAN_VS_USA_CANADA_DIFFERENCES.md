@@ -1,5 +1,7 @@
 # Kameo — Elements of Power across Xbox 360 regions
 
+[Evidence and dataset guide](EVIDENCE.md) · [Audio and localisation](LOCALISATION.md)
+
 **All 477 non-executable files match byte for byte across Europe Rev 1, Japan and USA/Canada.** Only the header of `default.xex` changes. The executable payload, declared code pages and all file placements agree. The discs remain distinct releases with different execution metadata and region masks.
 
 The existing 478-file working tree matches Europe Rev 1 by exact path and SHA-256. The other staged executable copies also match Europe. No separate World retail image or earlier European pressing was found among the project inputs. World labels belong to the [five downloadable packages](DLC.md).
@@ -24,7 +26,9 @@ Each ISO is 7,834,892,288 bytes (3,825,631 sectors of 2,048 bytes). Each XDVDFS 
 | Europe Rev 1 vs USA/Canada | 1,505,843,069 | 477 | `default.xex` | 316 | 0 |
 | Japan vs USA/Canada | 1,505,847,326 | 477 | `default.xex` | 310 | 0 |
 
-Every pair differs in the same 739,543 sectors. Only sectors 1,911,955–1,911,956 and 1,911,958 intersect listed files, all in the XEX header. The other differences occupy sectors 129,824–129,855, 129,858–129,872, 129,888–131,630, 131,648–356,482 and 3,184,781–3,697,695. These lie before the first or after the last listed file. Ranges use zero-based inclusive ISO sector numbers. The contents of those outside ranges were not classified.
+Every pair differs in the same 739,543 sectors. Only sectors 1,911,956 and 1,911,958 overlap listed files. Both fall in the XEX header. The [file matrix](data/files.csv) places `default.xex` at ISO byte 3,915,685,888 (sector 1,911,956). The preceding sector, 1,911,955, also changes but lies in a gap between files.
+
+The remaining changes occupy sectors 129,824–129,855, 129,858–129,872, 129,888–131,630, 131,648–356,482 and 3,184,781–3,697,695. These ranges lie before the first or after the last listed file. Sector numbers are zero-based and ranges include both endpoints. The contents outside listed files were not classified.
 
 ## Executable and code
 
