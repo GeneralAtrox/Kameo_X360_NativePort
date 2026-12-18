@@ -1,17 +1,40 @@
-# Kameo: Elements of Power (Xbox 360) native port
+# Kameo: Elements of Power (Xbox 360)
 
-This repository documents work on a native Windows port of Kameo using DecompPipeline’s Xbox 360 kit. It contains research notes only. There is no downloadable build here.
+Native Windows port. Contains no game data: it needs your own retail disc.
 
-## Current progress
+### Campaign checkpoints
 
-The local development build reaches the title screen and main menu. A recorded input test selected **Play**, reached the ice-wall tutorial and demonstrated climbing and leaping. The rest of the game remains unverified.
+Contact sheet of 24 campaign checkpoints, captured headless at 1280 × 720 on the port.
 
-## Game files
+<a href="docs/previews/kameo-levels.png"><img src="docs/previews/kameo-levels.png" width="607" alt="Kameo campaign checkpoints"></a>
 
-Running the port requires files from your own Xbox 360 disc. The development build uses the European Rev 1 release. The repository includes no game files, DLC packages, generated code or executables.
+## Status
 
-## Research notes
+| | |
+| :--- | :--- |
+| **Latest Release** | [`v0.1.0-preview`](https://github.com/Phangrade-Ports/Kameo_X360_NativePort/releases/tag/v0.1.0-preview) |
+| **Supported Discs** | **Europe Rev 1**, **USA/Canada** and **Japan**, accepted by the exact hash of each `default.xex`. Only Europe Rev 1 has been booted. |
+| **Verified** | In the 17 December scene sweep, 25 of 28 sampled campaign scenes passed a short headless entry test and three did not (see Known limits). The whole game has not been played through. |
+| **Performance** | Not at 60 FPS yet: 41 to 57 frames shown per second in the three scenes checked for this release. |
 
-- [Europe Rev 1, Japan and USA/Canada compared](docs/EUROPE_REV1_VS_JAPAN_VS_USA_CANADA_DIFFERENCES.md) — All 477 non-executable files match. Only the executable header differs among the files on the three discs. Cross-region saves and updates remain untested.
-- [Regional evidence and datasets](docs/EVIDENCE.md) · [Audio and localisation](docs/LOCALISATION.md)
-- [Downloadable content](docs/DLC.md) — An inventory of four game add-ons and one dashboard theme, including files shared between packs. The packages were inspected offline. Loading them in the port remains untested.
+## How to Play
+
+1. Download `Kameo-port-win64-<version>.zip` from [Releases](https://github.com/Phangrade-Ports/Kameo_X360_NativePort/releases).
+2. Extract it to a writable folder and add your own disc files as `game\data\` (including `default.xex`) and the matching `game\image.bin`. The release notes give its SHA-256.
+3. Run **`Play.cmd`**. Saves go in `save\` and the log in `run.log`.
+
+## Known limits
+
+- Thorn's Pass stops with a guest write to address 0x600. The Knight boss is untested, and one Water Temple run stopped on an unrecognised Direct3D resource.
+- Cross-region saves, downloadable content and audible sound quality are untested.
+
+## Region, language and content notes
+
+- [Europe Rev 1, Japan and USA/Canada compared](docs/EUROPE_REV1_VS_JAPAN_VS_USA_CANADA_DIFFERENCES.md): all 477 non-executable files match byte for byte; only the executable header differs.
+- [Audio and localisation](docs/LOCALISATION.md) · [Downloadable content](docs/DLC.md) · [Evidence and datasets](docs/EVIDENCE.md)
+
+## Links
+
+[Releases](https://github.com/Phangrade-Ports/Kameo_X360_NativePort/releases) · [PortPipeline](https://github.com/GeneralAtrox/PortPipeline)
+
+This project is unofficial and unaffiliated with the game's publisher or developer.
